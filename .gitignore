@@ -1,0 +1,54 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+pyvenv.cfg
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local DBs and data caches
+data/logs.duckdb
+*.sqlite3
+*.db
+
+# Logs and reports
+*.log
+reconciliation_report.csv
+
+# Environment variables
+.env
+.env.*
+
+# Testing / coverage
+htmlcov/
+.coverage
+.pytest_cache/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+
+# Misc
+pip-wheel-metadata/
+
+# End of file
