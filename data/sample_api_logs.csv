@@ -1,0 +1,4 @@
+timestamp,ingestion_time,request_id,service_name,endpoint,method,endpoint_template,status,latency_ms,log_level,user_id,session_id,client_ip,client_country,region,client_device,user_type,correlation_id,hour_of_day,error_flag,latency_bucket,is_peak_hour,cumulative_user_requests,error_message
+2025-12-11T21:47:20.600,2025-12-11T21:51:13.600,88859e91-f91f-4bb6-b47d-62cf5196dfa9,auth-service,/auth/refresh,POST,/auth/refresh,200,104,INFO,,,78.227.77.17,US,NA,desktop,guest,,21,False,medium,False,0,
+2025-12-11T21:47:20.600,2025-12-11T21:48:42.600,7dca4ce1-960d-49ae-88a4-aa036fcfa59e,search-service,/suggest,GET,/suggest,200,30,INFO,user_207,,154.113.86.140,US,NA,desktop,admin,,21,False,fast,False,1,
+2025-12-11T21:47:20.600,2025-12-11T21:50:08.600,8e3a7cab-77a9-488d-babf-95bc4b34dde3,auth-service,/auth/login,POST,/auth/login,200,86,INFO,,,194.150.37.141,GB,EU,mobile,registered,,21,False,fast,False,0,

@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "source": "data/sample_api_logs.csv",
+      "rows": 3,
+      "duplicates": 0,
+      "columns": "timestamp,ingestion_time,request_id,service_name,endpoint,method,endpoint_template,status,latency_ms,log_level,user_id,session_id,client_ip,client_country,region,client_device,user_type,correlation_id,hour_of_day,error_flag,latency_bucket,is_peak_hour,cumulative_user_requests,error_message",
+      "sample_hash": "395306008ead3e7ca084bf5f7b6c0fe2"
+    },
+    {
+      "source": "data/sample_api_logs.jsonl",
+      "rows": 3,
+      "duplicates": 0,
+      "columns": "timestamp,ingestion_time,request_id,service_name,endpoint,method,endpoint_template,status,latency_ms,log_level,user_id,session_id,client_ip,client_country,region,client_device,user_type,correlation_id,hour_of_day,error_flag,latency_bucket,is_peak_hour,cumulative_user_requests,error_message",
+      "sample_hash": "395306008ead3e7ca084bf5f7b6c0fe2"
+    }
+  ]
+}
